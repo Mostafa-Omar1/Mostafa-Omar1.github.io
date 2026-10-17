@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mostafa Wahid Omar — Data Scientist & AI Engineer</title>
+<meta name="description" content="Portfolio of Mostafa Wahid Omar: Data Scientist & AI Engineer specializing in NLP, LLM agents, and deep learning.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <nav class="navbar">
+    <div class="brand">Mostafa<span>.</span></div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <a href="Mostafa_Wahid_Omar_CV.pdf" class="btn-ghost" download>Resume</a>
+    </div>
+  </nav>
+
+  <div class="hero-content">
+    <p class="eyebrow">Hi, I'm</p>
+    <h1>Mostafa Wahid Omar</h1>
+    <h2 class="role">Data Scientist &amp; AI Engineer</h2>
+    <p class="hero-sub">
+      I build NLP systems, LLM agents, and deep learning models — from scratch implementations
+      to production-style agentic RAG pipelines. Benchmarked against SOTA, tested, and shipped.
+    </p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn-primary">View Projects</a>
+      <a href="https://github.com/Mostafa-Omar1" class="btn-ghost" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/mostafa-omar-005ab9294" class="btn-ghost" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section id="about" class="section">
+  <h3 class="section-title">About</h3>
+  <p class="about-text">
+    I'm a Data Scientist and AI Engineer who completed ITI's intensive Artificial Intelligence
+    professional diploma (72 hrs — Python, linear algebra, probability &amp; statistics, numerical
+    optimization, and deep learning). Since then I've built a growing portfolio of NLP and LLM-agent
+    systems: from hand-written CRF and attention layers to agentic/corrective RAG pipelines and
+    multi-agent orchestration with CrewAI. I like comparing "built from scratch" baselines against
+    fine-tuned transformers to really understand what the pretrained models are buying you — and I
+    write tests for my models the same way I would for any other piece of software.
+  </p>
+</section>
+
+<section id="projects" class="section">
+  <h3 class="section-title">Featured Projects</h3>
+  <div class="project-grid">
+
+    <article class="card">
+      <div class="card-top">
+        <h4>Named Entity Recognition System</h4>
+        <span class="metric">91.3% F1</span>
+      </div>
+      <p>4 NER architectures from scratch (LSTM, BiLSTM, BiLSTM-CRF with hand-written Viterbi decoding) benchmarked against fine-tuned BERT on CoNLL-2003. CRF layer cut invalid tag transitions from 72 to 2.</p>
+      <div class="tags"><span>PyTorch</span><span>BERT</span><span>CRF</span><span>Gradio</span></div>
+      <a href="https://github.com/Mostafa-Omar1/Named-Entity-Recognition-System" target="_blank" rel="noopener">View on GitHub →</a>
+    </article>
+
+    <article class="card">
+      <div class="card-top">
+        <h4>Agentic RAG System</h4>
+        <span class="metric">5 tools</span>
+      </div>
+      <p>Planning agent (plan → act → observe → refine → answer) over hybrid dense + BM25 retrieval, with multi-hop query decomposition and a full pytest suite across both online/offline backends.</p>
+      <div class="tags"><span>Claude tool-use</span><span>FAISS/BM25</span><span>Streamlit</span></div>
+      <a href="https://github.com/Mostafa-Omar1/agentic-rag-system" target="_blank" rel="noopener">View on GitHub →</a>
+    </article>
+
+    <article class="card">
+      <div class="card-top">
+        <h4>Corrective RAG (CRAG)</h4>
+        <span class="metric">Paper → code</span>
+      </div>
+      <p>End-to-end implementation of the Corrective RAG algorithm (Yan et al., 2024): grades every retrieved chunk, rewrites weak queries, and refuses to answer without verified context.</p>
+      <div class="tags"><span>FAISS</span><span>sentence-transformers</span><span>Streamlit</span></div>
+      <a href="https://github.com/Mostafa-Omar1/corrective-rag-system" target="_blank" rel="noopener">View on GitHub →</a>
+    </article>
+
+    <article class="card">
+      <div class="card-top">
+        <h4>Emotion Classification with Attention</h4>
+        <span class="metric">81.4% acc</span>
+      </div>
+      <p>LSTM / GRU / BiLSTM+Bahdanau attention vs. fine-tuned DistilBERT on 28k GoEmotions samples, with attention-weight heatmaps and a live Gradio demo.</p>
+      <div class="tags"><span>PyTorch</span><span>DistilBERT</span><span>GloVe</span></div>
+      <a href="https://github.com/Mostafa-Omar1/Emotion-Classification-with-Attention" target="_blank" rel="noopener">View on GitHub →</a>
+    </article>
+
+    <article class="card">
+      <div class="card-top">
+        <h4>Consumer Complaint Classification</h4>
+        <span class="metric">88.1% acc</span>
+      </div>
+      <p>End-to-end pipeline classifying 113k+ complaint narratives into product categories; fine-tuned DistilBERT beat the best GRU baseline by nearly 3 points of macro-F1.</p>
+      <div class="tags"><span>TensorFlow/Keras</span><span>DistilBERT</span></div>
+      <a href="https://github.com/Mostafa-Omar1/Consumer-Complaint-Classification" target="_blank" rel="noopener">View on GitHub →</a>
+    </article>
+
+    <article class="card">
+      <div class="card-top">
+        <h4>Realistic Human Face Generation</h4>
+        <span class="metric">DCGAN</span>
+      </div>
+      <p>DCGAN built from scratch in PyTorch generating 64×64 synthetic human faces from noise, trained on up to 200k CelebA images with latent-space interpolation.</p>
+      <div class="tags"><span>PyTorch</span><span>CelebA</span><span>GANs</span></div>
+      <a href="https://github.com/Mostafa-Omar1/Realistic-Human-Face-Generation-using-GAN" target="_blank" rel="noopener">View on GitHub →</a>
+    </article>
+
+  </div>
+
+  <h4 class="subsection-title">More Projects</h4>
+  <div class="project-grid secondary">
+
+    <article class="card small">
+      <h4>Multi-Agent Procurement Assistant</h4>
+      <p>CrewAI pipeline — 5 sequential agents search, scrape, score, and auto-generate an HTML procurement report.</p>
+      <div class="tags"><span>CrewAI</span><span>Tavily</span></div>
+      <a href="https://github.com/Mostafa-Omar1/multi-agent-procurement-assistant" target="_blank" rel="noopener">GitHub →</a>
+    </article>
+
+    <article class="card small">
+      <h4>Course Q&amp;A RAG System</h4>
+      <p>ChromaDB + Claude RAG over PDF/DOCX/CSV/TXT course materials with cited answers in a Gradio chat UI.</p>
+      <div class="tags"><span>ChromaDB</span><span>Gradio</span></div>
+      <a href="https://github.com/Mostafa-Omar1/Course-QA-RAG-System" target="_blank" rel="noopener">GitHub →</a>
+    </article>
+
+    <article class="card small">
+      <h4>Sentiment Analysis Transformer</h4>
+      <p>Transformer built from scratch (embeddings + positional encoding + multi-head attention) for IMDB sentiment — 84.9% test accuracy.</p>
+      <div class="tags"><span>TensorFlow</span></div>
+      <a href="https://github.com/Mostafa-Omar1/sentiment-analysis-transformer" target="_blank" rel="noopener">GitHub →</a>
+    </article>
+
+    <article class="card small">
+      <h4>Exam Cheating Detector</h4>
+      <p>YOLOv8 + ByteTrack desktop proctoring app flagging phone use and excessive movement during exams.</p>
+      <div class="tags"><span>YOLOv8</span><span>OpenCV</span></div>
+      <a href="https://github.com/Mostafa-Omar1/exam-cheating-detector" target="_blank" rel="noopener">GitHub →</a>
+    </article>
+
+  </div>
+</section>
+
+<section id="skills" class="section">
+  <h3 class="section-title">Skills</h3>
+  <div class="skills-grid">
+    <div class="skill-group">
+      <h5>Deep Learning</h5>
+      <p>PyTorch, TensorFlow/Keras, HuggingFace Transformers, custom CRF/attention/Transformer implementations</p>
+    </div>
+    <div class="skill-group">
+      <h5>NLP</h5>
+      <p>NER, sentiment &amp; emotion classification, BERT/DistilBERT fine-tuning, GloVe, seqeval</p>
+    </div>
+    <div class="skill-group">
+      <h5>LLM / Agentic AI</h5>
+      <p>Agentic &amp; Corrective RAG, CrewAI, Claude tool-use, FAISS, ChromaDB, BM25 hybrid retrieval</p>
+    </div>
+    <div class="skill-group">
+      <h5>Computer Vision</h5>
+      <p>DCGANs, YOLOv8, ByteTrack, OpenCV</p>
+    </div>
+    <div class="skill-group">
+      <h5>ML &amp; Stats</h5>
+      <p>scikit-learn, probability &amp; statistics, linear algebra, numerical optimization</p>
+    </div>
+    <div class="skill-group">
+      <h5>Tools</h5>
+      <p>Streamlit, Gradio, pandas, NumPy, SQLite, pytest, Git/GitHub</p>
+    </div>
+  </div>
+</section>
+
+<section id="education" class="section">
+  <h3 class="section-title">Education</h3>
+  <div class="edu-card">
+    <div class="edu-row">
+      <strong>Information Technology Institute (ITI)</strong>
+      <span>Aug 2025</span>
+    </div>
+    <p>Artificial Intelligence Professional Diploma (72 hrs) — Introduction to AI, Probability &amp; Statistics
+    for ML, Linear Algebra for Data Science, Numerical Optimization, Python, Data Preparation &amp; Exploration,
+    Neural Networks &amp; Deep Learning.</p>
+  </div>
+</section>
+
+<section id="contact" class="section contact-section">
+  <h3 class="section-title">Get in Touch</h3>
+  <p>Open to Data Science / AI Engineering roles and collaborations.</p>
+  <div class="contact-links">
+    <a href="mailto:mostaf.omar6839@gmail.com">mostaf.omar6839@gmail.com</a>
+    <a href="https://github.com/Mostafa-Omar1" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.linkedin.com/in/mostafa-omar-005ab9294" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <p>© 2026 Mostafa Wahid Omar. Built with plain HTML/CSS, deployed on GitHub Pages.</p>
+</footer>
+
+</body>
+</html>
