@@ -76,11 +76,12 @@ a:hover { text-decoration: underline; }
 
 .hero-photo {
   flex-shrink: 0;
-  width: 150px;
-  height: 150px;
+  width: 180px;
+  height: 180px;
   border-radius: 50%;
-  padding: 3px;
+  padding: 4px;
   background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  box-shadow: 0 10px 30px rgba(95,180,255,0.18);
 }
 
 .hero-photo img {
@@ -88,7 +89,7 @@ a:hover { text-decoration: underline; }
   height: 100%;
   border-radius: 50%;
   object-fit: cover;
-  object-position: center 12%;
+  object-position: center center;
   display: block;
   border: 3px solid var(--bg);
 }
@@ -96,7 +97,7 @@ a:hover { text-decoration: underline; }
 @media (max-width: 700px) {
   .hero-content { flex-direction: column-reverse; text-align: center; }
   .hero-cta { justify-content: center; }
-  .hero-photo { width: 120px; height: 120px; }
+  .hero-photo { width: 140px; height: 140px; }
 }
 
 .eyebrow {
